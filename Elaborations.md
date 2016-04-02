@@ -2,58 +2,58 @@
 
 #Supplemental Specifications:
 _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
-1. Functionality
-  1.1 Capability 
-Menu that allows individual candidates to be selected and have their poll data displayed on the electoral map. (1)  
-Each candidate check box will be a unique color to identify them on the map. (3)
-User cannot input invalid candidate selections (2)
-Dynamic electoral map of the US (1)
-Map will display all 50 States. (1)
-Each state displays the poll number for every selected candidate for that week. (1)
-Each state will be a color that corresponds to the leading selected candidate. (1)
-When the mouse hovers over a state, a popup of that state's polling data is displayed. (3)
-User can zoom into the map to get a better resolution on specific parts of the map (3)
-Above the Map will be a percentage bar, roughly the width of the map (2)
-The bar will be filled in with each candidate's color depending on how well they’re polling overall. If Trump is at 40%, Cruz is at 30% and Rubio is at 30% then the bar should be colored 40% with Trumps color and so on. (2)
-Selected candidates or candidates are displayed below the percentage bar (2)
-Below the map will be articles related to that week (1)
-Links to these articles will be presented as a vertical list of their headlines. (2)
-Limit on number of articles at any one point (3)
-Users can scroll down the list to see more article titles (4) 
-Click on an article to be redirected to the article. (3)
-To the right of the map the user will be given a vertical list of keywords from that week’s news cycle. (3)
-User can select a keyword to modify the article ordering so articles pertaining to the keyword are shown at the top (5)
-Calendar that allows the date of the data to change (2)
-The map, headlines, percentage bar and keywords will change to selected week containing the date (2)
-Create error for invalid date (3)
-Reset button that returns website to default website (default date and candidate) (3)
 
+##1. Functionality
+###1.1 Capability
+- Menu that allows individual candidates to be selected and have their poll data displayed on the electoral map. _(1)_  
+    - Each candidate check box will be a unique color to identify them on the map. _(3)_
+    - User cannot input invalid candidate selections _(2)_
+- Dynamic electoral map of the US _(1)_
+    - Map will display all 50 States. _(1)_
+    - Each state displays the poll number for every selected candidate for that week. _(1)_
+    - Each state will be a color that corresponds to the leading selected candidate. _(1)_
+    - When the mouse hovers over a state, a popup of that state's polling data is displayed. _(3)_
+    - User can zoom into the map to get a better resolution on specific parts of the map _(3)_
+- Above the Map will be a percentage bar, roughly the width of the map _(2)_
+    - The bar will be filled in with each candidate's color depending on how well they’re polling overall. If Trump is at 40%, Cruz is at 30% and Rubio is at 30% then the bar should be colored 40% with Trumps color and so on. _(2)_
+    - Selected candidates or candidates are displayed below the percentage bar _(2)_
+- Below the map will be articles related to that week _(1)_
+    - Links to these articles will be presented as a vertical list of their headlines. _(2)_
+    - Limit on number of articles at any one point _(3)_
+    - Users can scroll down the list to see more article titles _(4)_ 
+    - Click on an article to be redirected to the article. _(3)_
+- To the right of the map the user will be given a vertical list of keywords from that week’s news cycle. _(3)_
+    - User can select a keyword to modify the article ordering so articles pertaining to the keyword are shown at the top _(5)_
+- Calendar that allows the date of the data to change _(2)_
+    - The map, headlines, percentage bar and keywords will change to selected week containing the date _(2)_
+    - Create error for invalid date _(3)_
+- Reset button that returns website to default website (default date and candidate) _(3)_
 
-  1.2 Reusability 
-Should work for any presidential election, not just this election specifically. (3)  
-Don’t hardcode candidates. (2)
+###1.2 Reusability 
+- Should work for any presidential election, not just this election specifically. _(3)_
+- Don’t hardcode candidates. _(2)_
 
-  1.3 Security 
-Making changes to the web page requires a password to be entered. (5)
+###1.3 Security 
+- Making changes to the web page requires a password to be entered. _(5)_
 
-2. Usability
-Candidate colors will be easy to differentiate. (2)
-Check boxes will be large so selection is easy. (2)
-Scrolling through article titles will be possible without a mouse scroll wheel. (3)
-Borders of the states will be clearly defined. (4)
-Number of article titles displayed at any one time isn’t too large; no more than 10. (4)
+##2. Usability
+- Candidate colors will be easy to differentiate. _(2)_
+- Check boxes will be large so selection is easy. _(2)_
+- Scrolling through article titles will be possible without a mouse scroll wheel. _(3)_
+- Borders of the states will be clearly defined. _(4)_
+- Number of article titles displayed at any one time isn’t too large; no more than 10. _(4)_
 
-3. Reliability
-Map is always showing the candidates selected, no matter how many previous selections took place. (2)
-Map is always displaying the current week when you load the page. (1)
-All features are always displaying data for that week. (1)
+##3. Reliability
+- Map is always showing the candidates selected, no matter how many previous selections took place. _(2)_
+- Map is always displaying the current week when you load the page. _(1)_
+- All features are always displaying data for that week. _(1)_
 
-4. Performance
-Map changes within a second of selecting a new candidate. (2)
-Page loads within a second upon arrival. (2)
+##4. Performance
+- Map changes within a second of selecting a new candidate. _(2)_
+- Page loads within a second upon arrival. _(2)_
 
-5. Supportability
-Features work as expected for both chrome (2) and firefox (1). 
+##5. Supportability
+- Features work as expected for both chrome (2) and firefox (1). 
 
 
 #Deployment Diagram:
