@@ -1,5 +1,6 @@
 #Domain Model: 
-
+![](http://i.imgur.com/ZB0XNCe.png)
+
 #Supplemental Specifications:
 _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
 
@@ -55,21 +56,10 @@ _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
 ##5. Supportability
 - Features work as expected for both chrome (2) and firefox (1). 
 
-
 #Deployment Diagram:
-
-
-
-
-
-
-
-
-
-
+![](http://i.imgur.com/EFPAFIJ.png)
 
 #Use Cases:
-
 | Use Case | ChangeCandidate |
 | --- | --- |
 | Identifier | UC1 |
@@ -296,5 +286,6 @@ _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
 - Follow the Updated Schedule to complete a working outline for Stakeholder Review #1
 - Basic demo
 
-
-Prototype of the web page that Steven created
+---
+![](http://i.imgur.com/4k7ClnF.png)
+_Prototype of the web page that Steven created_
