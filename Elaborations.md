@@ -104,7 +104,7 @@ _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
 | Description | The FilterHeadLines use case models a User filtering through the headlines using the keywords |
 | Actors | User |
 | Preconditions | A candidate or pair of candidates, and time frame are selected |
-| Flow of Events | <ol></li>The use case starts when a User selects a keyword</li> <li>The system updates the list of headlines</li> <li>The User selects a headline</li> <li>The system redirects to the original article</li></ol> |
+| Flow of Events | <ol><li>The use case starts when a User selects a keyword</li> <li>The system updates the list of headlines</li> <li>The User selects a headline</li> <li>The system redirects to the original article</li></ol> |
 | Postconditions | The user gets redirected to the article on the news site of the selected headline |
 
 
