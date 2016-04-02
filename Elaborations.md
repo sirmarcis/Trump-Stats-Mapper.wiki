@@ -227,78 +227,85 @@ The user gets redirected to the article on the news site of the selected headlin
 
 
 #Updated Schedule:
-##Iteration 1 | March 7th, 2016 - March 14th, 2016:
-Garrett/Steven:
-Define size of map (including Alaska & Hawaii)
-Start creation of map
-Anders/Garrett: 
-	Parse poll data from (http://www.realclearpolitics.com/epolls/latest_polls/)
-Parse some of the news sites (http://www.bbc.com/  |  http://www.foxnews.com/ | http://www.cnn.com/ )
-	Darren:
-Create a HTML page with CSS for us to build on. With a place for all the components.
-Get code for a generic python backend
-Iteration 2 | March 14th, 2016 - March 21st, 2016:
-	Garrett/Steven:
-		Finish blank map
-Create tooltips when hover over states
-Anders/Garrett:
-Finish parsing all of the news sites. ( http://www.nbcnews.com/ | http://www.reuters.com/news | http://www.rt.com/news | http://www.bloomberg.com/bw/authors/3344-bloomberg-news )
-Darren:
-Create UI elements for articles/keywords/candidate selection box with place values
-		Create database
-Iteration 3 | March 21st,2016 - March 28th, 2016:
-	Garrett/Steven:
-		Display polling data on map
-Create animate for states changing color
-Anders/Garrett:
-	Analyze headlines from news sites to get keywords
-	Store news headlines and keywords in database
-	Store polling data on database
-Darren:
-Buy, setup, and configure a domain
-Add functional calendar for time selection
-Iteration 4 | March 28th, 2016 - April 4th, 2016:
-	Garrett/Steven:
-		Start making data on map change (pressing buttons change the map’s data)
-Create button group for candidates
-	Darren/Anders:
-Add headlines/keywords to the website (including original links to articles)
-Stakeholder Review #1 | April 7th, 2016:
-	Steven/Garrett: 
-Display sequence diagrams
-Display static class diagrams	
-		Contribution summary and status report
-Anders:
-CRC cards
-Darren:
-	Design Approach
-Iteration 5 | April 4th, 2016 - April 11th, 2016:
-	Garrett/Steven:
-		Finish map/any extra functionality of the map
-			Add zoom functionality
-Add overall percentage bar
-	Anders:
-		Link keywords to headlines
-	Darren:
-Set default values (Trump and current date)
-Create reset button
-Iteration 6 | April 11th, 2016 - April 18th, 2016:
-	Everyone:
-		Refine keywords
-		Create filter for news sources
-		Add all error checking (time, candidates, etc.)
-Stakeholder Review #2 | April 28th, 2016:
-	Everyone:
-		Perform a code review
-	Steven/Garrett: 
-Provide testing documents
-Anders/Darren:
-Contribution summaries and status report
-Iteration 7 | April 18th, 2016 - April 28th, 2016:
-	Everyone:
-		Testing
-		  - Test cases
-		  - Bug fixing
+###Iteration 1 | March 7th, 2016 - March 14th, 2016:
+- Garrett/Steven:
+    - Define size of map (including Alaska & Hawaii)
+    - Start creation of map
+- Anders/Garrett: 
+    - Parse poll data from (http://www.realclearpolitics.com/epolls/latest_polls/)
+    - Parse some of the news sites (http://www.bbc.com/  |  http://www.foxnews.com/ | http://www.cnn.com/ )
+- Darren:
+    - Create a HTML page with CSS for us to build on. With a place for all the components.
+    - Get code for a generic python backend
+
+###Iteration 2 | March 14th, 2016 - March 21st, 2016:
+- Garrett/Steven:
+    - Finish blank map
+    - Create tooltips when hover over states
+- Anders/Garrett:
+    - Finish parsing all of the news sites. ( http://www.nbcnews.com/ | http://www.reuters.com/news | http://www.rt.com/news | http://www.bloomberg.com/bw/authors/3344-bloomberg-news )
+- Darren:
+    - Create UI elements for articles/keywords/candidate selection box with place values
+    - Create database
+
+###Iteration 3 | March 21st,2016 - March 28th, 2016:
+- Garrett/Steven:
+    - Display polling data on map
+    - Create animate for states changing color
+- Anders/Garrett:
+    - Analyze headlines from news sites to get keywords
+    - Store news headlines and keywords in database
+    - Store polling data on database
+- Darren:
+    - Buy, setup, and configure a domain
+    - Add functional calendar for time selection
+
+###Iteration 4 | March 28th, 2016 - April 4th, 2016:
+- Garrett/Steven:
+    - Start making data on map change (pressing buttons change the map’s data)
+    - Create button group for candidates
+- Darren/Anders:
+    - Add headlines/keywords to the website (including original links to articles)
+
+###Stakeholder Review #1 | April 7th, 2016:
+- Steven/Garrett: 
+    - Display sequence diagrams
+    - Display static class diagrams	
+    - Contribution summary and status report
+- Anders:
+    - CRC cards
+- Darren:
+    - Design Approach
+
+###Iteration 5 | April 4th, 2016 - April 11th, 2016:
+- Garrett/Steven:
+    - Finish map/any extra functionality of the map
+    - Add zoom functionality
+    - Add overall percentage bar
+- Anders:
+    - Link keywords to headlines
+- Darren:
+    - Set default values (Trump and current date)
+    - Create reset button
+###Iteration 6 | April 11th, 2016 - April 18th, 2016:
+- Everyone:
+    - Refine keywords
+    - Create filter for news sources
+    - Add all error checking (time, candidates, etc.)
+
+###Stakeholder Review #2 | April 28th, 2016:
+- Everyone:
+    - Perform a code review
+- Steven/Garrett: 
+    - Provide testing documents
+- Anders/Darren:
+    - Contribution summaries and status report
+
+###Iteration 7 | April 18th, 2016 - April 28th, 2016:
+- Everyone:
+    - Testing
+    - Test cases
+    - Bug fixing
 
 
 #Contribution Summary:
