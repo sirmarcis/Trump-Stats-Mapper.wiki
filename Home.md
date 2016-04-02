@@ -1,3 +1,5 @@
-See the sidebar for project deliverables.
+#Trump Stats Mapper
 
-See the [README.md](https://github.com/sirmarcis/Trump-Stats-Mapper#trump-stats-mapper) for information.
+- See the sidebar for project deliverables.
+
+- See the [README.md](https://github.com/sirmarcis/Trump-Stats-Mapper#trump-stats-mapper) for information.
