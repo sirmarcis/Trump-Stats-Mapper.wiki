@@ -70,89 +70,42 @@ _Priority: 1 to 5, with 1 being most prioritized, to 5 being least._
 
 #Use Cases:
 
+| Use Case | ChangeCandidate |
+| --- | --- |
+| Identifier | UC1 |
+| Description | The ChangeCandidate use case models a User changing from one candidate to another candidate or candidates |
+| Actors | User |
+| Preconditions | A candidate or pair of candidates, and time frame are selected |
+| Flow of Events | <ol><li>The use case starts when a User selects a candidate or multiple candidate <ol><li> If an invalid selection of candidates (multiple candidates of one party and at one  candidate of the other): The system displays a popup error message and User is returned to precondition</li></ol></li> <li>The system changes the map to show the newly selected candidate or candidates</li> <li>The system changes the headlines and links for the candidate/candidates</li> <li>The system changes the percentage bar and display of candidates above the map</li></ol> |
+| Postconditions | The map, the headlines and the percentage bar adjusts their data to show the newly selected candidate/candidates |
+
+| Use Case | ChangeTime |
+| --- | --- |
+| Identifier | UC2 |
+| Description | The ChangeTime use case models a User changing the week of displayed data |
+| Actors | User |
+| Preconditions | A candidate or pair of candidates, and time frame are selected |
+| Flow of Events | <ol><li>The use case starts when a User selects the date below the map</li> <li>The system shows a calendar</li> </li>The User selects a date on the calendar</li> <li>The system updates the map, headlines, and percentage bar for the newly selected date</li></ol> |
+| Postconditions | The map and headlines change their data for the newly selected date (week that date is on) |
 
 
-                             Use Case: ChangeCandidate
-Identifier
-UC1
-Description
-The ChangeCandidate use case models a User changing from one candidate to another candidate or candidates
-Actors
-User
-Preconditions
-A candidate or pair of candidates, and time frame are selected
-Flow of Events
-1. The use case starts when a User selects a candidate or multiple candidates
-        1-1. If an invalid selection of candidates (multiple candidates of one party and at one  candidate of the other):
-             The system displays a popup error message and User is returned to precondition
-2. The system changes the map to show the newly selected candidate or candidates
-3. The system changes the headlines and links for the candidate/candidates
-4. The system changes the percentage bar and display of candidates above the map
-Postconditions
-The map, the headlines and the percentage bar adjusts their data to show the newly selected candidate/candidates
+| Use Case | StatePopOut |
+| --- | --- |
+| Identifier | UC3 |
+| Description | The StatePopOut use case models a User hovering over a state to get more information about a candidate or candidates in that state |
+| Actors | User |
+| Preconditions | A candidate or pair of candidates, and time frame are selected |
+| Flow of Events | <ol><li>The use case starts when a User hovers over a state on map</li> <li>The system shows a pop out</li> <li>The User clicks outside the pop out</li> </li>The system removes the pop out</li></ol> |
+| Postconditions | The system goes back to the precondition |
 
-
-
-
-                                        Use Case: ChangeTime
-Identifier
-UC2
-Description
-The ChangeTime use case models a User changing the week of displayed data
-Actors
-User
-Preconditions
-A candidate or pair of candidates, and time frame are selected 
-Flow of Events
-1. The use case starts when a User selects the date below the map
-2. The system shows a calendar
-3. The User selects a date on the calendar
-4. The system updates the map, headlines, and percentage bar for the newly selected date
-Postconditions
-The map and headlines change their data for the newly selected date (week that date is on)
-
-
-
-
-
-
-                                        Use Case: StatePopOut
-Identifier
-UC3
-Description
-The StatePopOut use case models a User hovering over a state to get more information about a candidate or candidates in that state
-Actors
-User
-Preconditions
-A candidate or pair of candidates, and time frame are selected 
-Flow of Events
-1. The use case starts when a User hovers over a state on map
-2. The system shows a pop out
-3. The User clicks outside the pop out
-4. The system removes the pop out
-Postconditions
-The system goes back to the precondition
-
-
-
-
-
-                                        Use Case: FilterHeadLines
-Identifier
-UC4
-Description
-The FilterHeadLines use case models a User filtering through the headlines using the keywords
-Actors
-User
-Preconditions
-A candidate or pair of candidates, and time frame are selected 
-Flow of Events
-1. The use case starts when a User selects a keyword
-2. The system updates the list of headlines
-3. The User selects a headline
-4. The system redirects to the original article
-Postconditions
-The user gets redirected to the article on the news site of the selected headline
+| Use Case | FilterHeadLines |
+| --- | --- |
+| Identifier | UC4 |
+| Description | The FilterHeadLines use case models a User filtering through the headlines using the keywords |
+| Actors | User |
+| Preconditions | A candidate or pair of candidates, and time frame are selected |
+| Flow of Events | <ol></li>The use case starts when a User selects a keyword</li> <li>The system updates the list of headlines</li> <li>The User selects a headline</li> <li>The system redirects to the original article</li></ol> |
+| Postconditions | The user gets redirected to the article on the news site of the selected headline |
 
 
 
